@@ -1,0 +1,16 @@
+﻿<Window x:Class="OneUserControl.Views.DataEntry.StudentEntry"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OneUserControl.Views.DataEntry"
+        mc:Ignorable="d"
+        Title="StudentEntry" Height="450" Width="800">
+    <Grid>
+        <TextBox HorizontalAlignment="Left" Margin="374,110,0,0" TextWrapping="Wrap" Text="{Binding CurrentStudent.Nom}" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Margin="374,199,0,0" TextWrapping="Wrap" Text="{Binding CurrentStudent.Prenom}" VerticalAlignment="Top" Width="120"/>
+        <Button Content="save" HorizontalAlignment="Left" Margin="178,324,0,0" VerticalAlignment="Top" Height="48" Width="93" Click="Button_Click" />
+        <Button Content="cancel" HorizontalAlignment="Left" Margin="583,324,0,0" VerticalAlignment="Top" Height="48" Width="93" Click="Button_Click_1" />
+
+    </Grid>
+</Window>

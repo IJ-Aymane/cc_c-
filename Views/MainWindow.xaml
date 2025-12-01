@@ -1,0 +1,22 @@
+﻿<Window x:Class="OneUserControl.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OneUserControl"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="79*"/>
+            <RowDefinition Height="355*"/>
+        </Grid.RowDefinitions>
+        <StackPanel HorizontalAlignment="Left" Visibility="{Binding StackVisibility}" Margin="47,18,0,0" Orientation="Horizontal" VerticalAlignment="Top" Width="740">
+            <Button Command="{Binding ShowStudentCommand}" Content="Gestion Etudiant" Height="30" Width="136"/>
+            <Button Command="{Binding ShowProfCommand}" Content="Gestion prof" Width="136" Height="33" Margin="30,0,0,0"/>
+            <Button Command="{Binding LogoutCommand}" Content="Logout" Width="120" Height="33" HorizontalAlignment="Right" Margin="300,0,0,0"/>
+        </StackPanel>
+        <Grid Grid.Row="1" x:Name="GrContent"/>
+
+    </Grid>
+</Window>
